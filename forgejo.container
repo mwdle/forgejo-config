@@ -33,15 +33,15 @@ Environment=FORGEJO__mailer__ENABLED=true
 Environment=FORGEJO__mailer__FROM__FILE=/run/secrets/smtp_username
 Environment=FORGEJO__mailer__PASSWD__FILE=/run/secrets/smtp_password
 Environment=FORGEJO__mailer__PROTOCOL=smtps
-Environment=FORGEJO__mailer__SMTP_ADDR=heracles.mxrouting.net
+Environment=FORGEJO__mailer__SMTP_ADDR=mail.mikewad.com
 Environment=FORGEJO__mailer__SMTP_PORT=465
 Environment=FORGEJO__mailer__SUBJECT_PREFIX=[Forgejo]
 Environment=FORGEJO__mailer__USER__FILE=/run/secrets/smtp_username
 Environment=FORGEJO__repository__ENABLE_PUSH_CREATE_ORG=true
 Environment=FORGEJO__repository__ENABLE_PUSH_CREATE_USER=true
 Environment=FORGEJO__security__REVERSE_PROXY_TRUSTED_PROXIES=10.89.0.0/16
-Environment=FORGEJO__server__DOMAIN=git.mwdle.com
-Environment=FORGEJO__server__ROOT_URL=https://git.mwdle.com/
+Environment=FORGEJO__server__DOMAIN=git.mikewad.com
+Environment=FORGEJO__server__ROOT_URL=https://git.mikewad.com/
 Environment=FORGEJO__server__SSH_LISTEN_PORT=62222
 Environment=FORGEJO__server__SSH_PORT=62222
 Environment=FORGEJO__server__START_SSH_SERVER=true
@@ -50,7 +50,7 @@ Environment=FORGEJO__service__DISABLE_REGISTRATION=true
 Environment=FORGEJO__service__ENABLE_BASIC_AUTHENTICATION=false
 Environment=FORGEJO__service__ENABLE_NOTIFY_MAIL=true
 Environment=FORGEJO__service__REQUIRE_CAPTCHA_FOR_LOGIN=true
-Environment=FORGEJO__webhook__ALLOWED_HOST_LIST=jenkins.mwdle.com
+Environment=FORGEJO__webhook__ALLOWED_HOST_LIST=jenkins.mikewad.com
 Environment=FORGEJO__webhook__DELIVER_TIMEOUT=60
 Environment=USER_UID=1000
 Environment=USER_GID=1000
